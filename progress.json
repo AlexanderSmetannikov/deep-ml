@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-01T20:14:13.173Z",
+  "generated_at": "2026-12-20T19:27:46.028Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -399,6 +399,19 @@
       "last_pushed_at": "2026-10-01T20:14:11.969Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:58": {
+      "kind": "problem",
+      "id": "58",
+      "title": "Gaussian Elimination for Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/58",
+      "path": "problems/0058-gaussian-elimination-for-solving-linear-systems",
+      "first_solved_at": "2026-12-20T19:27:45.119Z",
+      "last_pushed_at": "2026-12-20T19:27:45.119Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
