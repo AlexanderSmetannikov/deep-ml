@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:38:32.631Z",
+  "generated_at": "2026-12-20T19:44:20.875Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -425,6 +425,19 @@
       "last_pushed_at": "2026-12-20T19:38:27.731Z",
       "language": "python",
       "lines": 49
+    },
+    "problem:331": {
+      "kind": "problem",
+      "id": "331",
+      "title": "Check Linear Independence of Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/331",
+      "path": "problems/0331-check-linear-independence-of-vectors",
+      "first_solved_at": "2026-12-20T19:44:20.093Z",
+      "last_pushed_at": "2026-12-20T19:44:20.093Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
