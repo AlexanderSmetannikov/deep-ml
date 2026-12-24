@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 21 problems · 0 labs · 16 math · 4 intuition
+**42** solved · 21 problems · 0 labs · 16 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -63,6 +63,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-24 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-24 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-24 | [solution](intuition/the-shadow-the-shadow) |
+| [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-24 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
 
 ---
 
