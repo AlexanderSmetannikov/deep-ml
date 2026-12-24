@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:46:19.964Z",
+  "generated_at": "2026-12-24T11:05:58.830Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -475,6 +475,19 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-24T10:46:19.057Z",
       "last_pushed_at": "2026-12-24T10:46:19.057Z"
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-24T11:05:58.161Z",
+      "last_pushed_at": "2026-12-24T11:05:58.161Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
