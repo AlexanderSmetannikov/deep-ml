@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**37** solved · 21 problems · 0 labs · 15 math · 1 intuition
+**38** solved · 21 problems · 0 labs · 15 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,6 +58,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-24 | [solution](intuition/move-together-do-they-move-together) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-24 | [solution](intuition/the-shadow-the-shadow) |
 
 ---
